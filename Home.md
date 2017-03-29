@@ -1,4 +1,4 @@
-_Welcome to the Mt.Everest-Hiking-Simulator wiki!_
+_Welcome to the Mt.Everest Hiking Simulator wiki!_
 
 ***
 
@@ -26,6 +26,7 @@ Time is affected by:
   - How you choose to cross ravines and ice faces.
   - The paths you choose affect how much time you spend. (e.g. risk climbing rock wall to save time, or take a path up the side that will take longer)
   - Tea time
+  - The pace you decide to go at (this can be changed mid-game)
   - How long you choose to stay at camps
   - The pace you go at 
   - Randomized factors (e.g. Snowstorms, gear breaking, losing the trail, helping fallen hikers {and how long it takes to revive them})
@@ -56,16 +57,25 @@ _What is held throughout the game. Sticks with you._
   - Number of People
   - Time (?)
   - Money (see Items)
+  - Rations (you may change this, and this will affect your health
 
 
 **Possible Mini Games:**
 
   - First Aid
-  - 
 
 
 **Health:**
+_Health is affected by how you play the game._ 
 
+Health can be affected by:
+  - Amount of Rations (no rations)
+  - Rate of Rations
+  - Pace
+  - Taking rests/stops
+  - Crossing Ravines and Ice Walls
+  - Cold
+  - Weather
 
 **Money:**
 
