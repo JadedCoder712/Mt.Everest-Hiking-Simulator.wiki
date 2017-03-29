@@ -28,5 +28,23 @@ Time is affected by:
   - Preset Factors: _Distance between camps, when you sleep_
 
 
+**Variables:**
+
+  - Health
+  - Cold
+  - Items (see above)
+  - Time
+  - People (?)
+  - Temperature/Weather (?)
+
+
+
+
+**Health:**
+
+
+
+
+**Weather:**
 
 
