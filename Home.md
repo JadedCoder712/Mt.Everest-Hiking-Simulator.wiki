@@ -57,7 +57,8 @@ _What is held throughout the game. Sticks with you._
   - Number of People
   - Time (?)
   - Money (see Items)
-  - Rations (you may change this, and this will affect your health
+  - Rate of Rations (you may change this, and this will affect your health)
+  - Pace
 
 
 **Possible Mini Games:**
