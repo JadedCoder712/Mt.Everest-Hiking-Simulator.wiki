@@ -29,16 +29,28 @@ Time is affected by:
 
 
 **Variables:**
+_What is held throughout the game. Sticks with you._
 
   - Health
   - Cold
   - Items (see above)
   - Time
-  - People (?)
-  - Temperature/Weather (?)
+  - People
+  - Risk Factors
 
 
+**Factors:**
+ _What changes the way you play your game._
 
+  - Weather
+  - Health
+  - Temperature
+  - Risk
+  - Amount of Items
+  - Cold
+  - Hikers Down
+  - Number of People
+  - Time (?)
 
 **Health:**
 
