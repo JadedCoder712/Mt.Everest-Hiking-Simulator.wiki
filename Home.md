@@ -11,6 +11,7 @@ _Welcome to the Mt.Everest-Hiking-Simulator wiki!_
 -Sherpa #3
 
 **Items:**
+_See below for more detail into the item system_
 -Rations
 -Sets of Clothes
 -Ice Picks
@@ -22,6 +23,9 @@ _Welcome to the Mt.Everest-Hiking-Simulator wiki!_
 Time is decided based on which point you choose to start from. 
 Time is affected by:
   - Resting and eating during hiking
+  - How you choose to cross ravines and ice faces.
+  - The paths you choose affect how much time you spend. (e.g. risk climbing rock wall to save time, or take a path up the side that will take longer)
+  - Tea time
   - How long you choose to stay at camps
   - The pace you go at 
   - Randomized factors (e.g. Snowstorms, gear breaking, losing the trail, helping fallen hikers {and how long it takes to revive them})
@@ -51,12 +55,38 @@ _What is held throughout the game. Sticks with you._
   - Hikers Down
   - Number of People
   - Time (?)
+  - Money (see Items)
+
+
+**Possible Mini Games:**
+
+  - First Aid
+  - 
+
 
 **Health:**
 
 
+**Money:**
+
+
+**Items:**
+
+Items can be bought at the beginning of the game. 
+At certain camps (such as Base Camp) there are options to buy items again. 
+Items can be scavenged off of dead hikers.
+Items are sometimes randomly lost/broken during regular hiking.
+Your decision of how to cross ravines or climb ice walls will decide whether you lose items at that time, and how many. 
+Items can be traded with other hikers.
 
 
 **Weather:**
+
+
+**Risk:**
+
+
+**Winning/Losing the Game:**
+
 
 
