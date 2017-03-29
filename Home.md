@@ -4,20 +4,20 @@ _Welcome to the Mt.Everest-Hiking-Simulator wiki!_
 
 
 **People:**
--Trek Leader (you!)
--Hiker #1(perhaps a friend)
--Sherpa #1
--Sherpa #2
--Sherpa #3
+- Trek Leader (you!)
+- Hiker #1(perhaps a friend)
+- Sherpa #1
+- Sherpa #2
+- Sherpa #3
 
 **Items:**
 _See below for more detail into the item system_
--Rations
--Sets of Clothes
--Ice Picks
--Tents
--Fuel
--Water
+- Rations
+- Sets of Clothes
+- Ice Picks
+- Tents
+- Fuel
+- Water
 
 **Time:**
 Time is decided based on which point you choose to start from. 
