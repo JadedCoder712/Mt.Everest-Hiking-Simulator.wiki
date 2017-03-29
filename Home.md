@@ -89,6 +89,7 @@ Items can be scavenged off of dead hikers.
 Items are sometimes randomly lost/broken during regular hiking.
 Your decision of how to cross ravines or climb ice walls will decide whether you lose items at that time, and how many. 
 Items can be traded with other hikers.
+If someone in your party dies, you must decide how to split up the items they are carrying, or leave them. You do have a certain amount of weight you can carry!
 
 
 **Weather:**
